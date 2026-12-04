@@ -1,0 +1,211 @@
+class,course,course_name,cadet,cn,sec,company,lesson_sum,lesson_cnt,unit_sum,unit_cnt,final_exam,pts,grade
+1CL,CD432,Community Development,"AQUINO, M, D",27016,E,B,83.7000,9,44.0000,2,0,-5.30,6.72105
+1CL,CD432,Community Development,"TRUMATA, M, C",27246,A,A,74.0000,8,48.0000,2,0,-4.00,6.77777
+1CL,CD432,Community Development,"BOGñALBAL, I, C",27035,J,E,84.2000,9,45.0000,2,0,-3.80,6.8
+1CL,CD432,Community Development,"MITRA, R, N",26243,I,B,67.0000,7,51.0000,2,0,-1.00,6.94117
+1CL,CD432,Community Development,"CASTILLO, J, E",26087,J,E,76.9000,8,49.0000,2,0,-0.10,6.99444
+1CL,LAW432,International Law and International Humanitarian Law,"SALVE, K, L",26304,G,G,95.4000,11,48.0000,2,0,-3.60,6.82857
+1CL,LAW432,International Law and International Humanitarian Law,"ACOSTA, C, B",26007,G,F,93.9000,11,53.0000,2,0,-0.10,6.99523
+2CL,IR332,International Relations,"ACIDO, G, M",28004,N,G,69.6600,9,57.3200,2,0,-6.02,6.68315
+2CL,IR332,International Relations,"CORDOVA, R, I",28099,E,H,74.0400,10,60.8700,2,0,-5.09,6.7455
+2CL,IR332,International Relations,"ASIS, R, P",26023,D,G,73.9200,9,54.1100,2,0,-4.97,6.73842
+2CL,IR332,International Relations,"DE GUZMAN, J, R",27072,I,A,71.3000,9,57.8900,2,0,-3.81,6.79947
+2CL,IR332,International Relations,"SIOCO, M, R",27299,C,D,92.6000,11,51.7700,2,0,-2.63,6.87476
+2CL,IR332,International Relations,"CUDIAMAT, J, H",28102,H,E,65.6000,8,59.3900,2,0,-1.01,6.94388
+2CL,IR332,International Relations,"MINA, D, B",26242,G,D,56.5000,7,61.7700,2,0,-0.73,6.95705
+2CL,IR332,International Relations,"GUANZON, C, A",28169,E,H,60.2200,8,65.6200,2,0,-0.16,6.99111
+2CL,LCO332,Leading Changing Organizations,"CORDOVA, R, I",28099,E,H,35.5000,4,15.5000,1,0,-12.00,5.66666
+2CL,LCO332,Leading Changing Organizations,"BALUYA, K, E",28047,E,H,54.5000,6,16.5000,1,0,-6.00,6.45454
+2CL,LCO332,Leading Changing Organizations,"ARELLANO, A, P",28034,E,H,47.5000,5,17.0000,1,0,-5.50,6.45
+2CL,LCO332,Leading Changing Organizations,"IRLANDA, V, P",28179,E,E,48.0000,5,19.0000,1,0,-3.00,6.7
+2CL,LCO332,Leading Changing Organizations,"CANGAYO, V, S",28080,E,H,46.5000,5,21.0000,1,0,-2.50,6.75
+2CL,LCO332,Leading Changing Organizations,"DERILO, A, N",28120,C,D,73.0000,8,15.5000,1,0,-2.50,6.80769
+2CL,LCO332,Leading Changing Organizations,"CALINISAN, C, E",27042,C,D,74.0000,8,15.5000,1,0,-1.50,6.88461
+2CL,LCO332,Leading Changing Organizations,"CASTRO, K, A",27051,H,F,47.0000,5,21.5000,1,0,-1.50,6.85
+2CL,LCO332,Leading Changing Organizations,"SOLIVEN, D, N",28390,J,G,58.5000,6,18.2500,1,0,-0.25,6.97727
+2CL,STAT332,Research Statistics,"BOTIGAN, V, B",26063,J,A,29.0000,6,0,0,0,-13.00,4.83333
+2CL,STAT332,Research Statistics,"GADO, J, A",25139,C,D,47.0000,8,34.0000,1,0,-10.00,6.23076
+2CL,STAT332,Research Statistics,"BLANCO, E, C",27033,L,B,0.0000,1,0,0,0,-7.00,0.0
+2CL,STAT332,Research Statistics,"JIMENEZ, E, C",28184,C,D,71.5000,9,24.0000,1,0,-2.50,6.82142
+2CL,WIT332,War and its Theorists,"VICLAR, J, B",27254,M,E,83.5000,12,25.0000,1,0,-10.50,6.38235
+2CL,WIT332,War and its Theorists,"DELA PEÑA, J, F",28115,M,E,72.5000,11,30.0000,1,0,-9.50,6.40625
+2CL,WIT332,War and its Theorists,"ESPIRITU, L, M",28136,O,H,77.0000,12,34.0000,1,0,-8.00,6.52941
+2CL,WIT332,War and its Theorists,"ACIDO, G, M",28004,N,G,95.5000,13,23.0000,1,0,-7.50,6.58333
+2CL,WIT332,War and its Theorists,"DE GUZMAN, J, R",27072,I,A,81.5000,12,30.0000,1,0,-7.50,6.55882
+2CL,WIT332,War and its Theorists,"MACALINTAL, V, L",27144,B,C,99.0000,14,27.0000,1,0,-7.00,6.63157
+2CL,WIT332,War and its Theorists,"CASTRO, R, O",28090,C,E,75.5000,11,31.0000,1,0,-5.50,6.65625
+2CL,WIT332,War and its Theorists,"MINA, D, B",26242,G,D,79.0000,11,28.0000,1,0,-5.00,6.6875
+2CL,WIT332,War and its Theorists,"VERGARA, J, D",28344,J,G,81.5000,12,33.0000,1,0,-4.50,6.73529
+2CL,WIT332,War and its Theorists,"CALINISAN, C, E",27042,C,D,78.0000,12,37.0000,1,0,-4.00,6.76470
+2CL,WIT332,War and its Theorists,"GUMASING, Z, T",28172,F,C,80.0000,12,35.0000,1,0,-4.00,6.76470
+2CL,WIT332,War and its Theorists,"NAVARRO, R, R",28247,M,E,79.0000,11,29.0000,1,0,-4.00,6.75
+2CL,WIT332,War and its Theorists,"QUINO, R, C",28284,M,D,64.5000,10,37.0000,1,0,-3.50,6.76666
+2CL,WIT332,War and its Theorists,"CRUZ, C, G",28101,O,H,94.0000,13,30.0000,1,0,-2.00,6.88888
+2CL,WIT332,War and its Theorists,"ASIS, R, P",26023,D,G,75.5000,10,28.0000,1,0,-1.50,6.9
+2CL,WIT332,War and its Theorists,"CUDIAMAT, J, H",28102,H,E,95.5000,14,36.0000,1,0,-1.50,6.92105
+2CL,WIT332,War and its Theorists,"ESCALA, V, P",28134,D,F,61.5000,9,35.0000,1,0,-1.50,6.89285
+2CL,WIT332,War and its Theorists,"MAADIL, A, B",28209,L,C,88.5000,12,29.0000,1,0,-1.50,6.91176
+2CL,WIT332,War and its Theorists,"OROPESA, R, A",28251,K,B,97.5000,14,34.0000,1,0,-1.50,6.92105
+2CL,WIT332,War and its Theorists,"SALIPSIP, E, S",27214,B,B,103.0000,14,29.0000,1,0,-1.00,6.94736
+2CL,WIT332,War and its Theorists,"ARAWAS, M, S",28032,N,G,100.5000,14,32.0000,1,0,-0.50,6.97368
+2CL,WIT332,War and its Theorists,"BALUYA, K, E",28047,E,H,94.5000,13,31.0000,1,0,-0.50,6.97222
+2CL,WIT332,War and its Theorists,"BIADO, A, C",26057,I,G,87.5000,12,31.0000,1,0,-0.50,6.97058
+3CL,MAT232,Differential Calculus,"GORGOD, R, D",27119,L,C,32.0000,9,80.5000,2,0,-20.50,5.92105
+3CL,MAT232,Differential Calculus,"BALANTA, J, C",28046,L,C,56.0000,12,79.0000,2,0,-19.00,6.13636
+3CL,MAT232,Differential Calculus,"PANAHON, A, F",28264,L,C,48.2500,10,84.2500,2,0,-7.50,6.625
+3CL,MAT232,Differential Calculus,"ALAUYA, U, N",28014,L,A,52.5000,10,82.2500,2,0,-5.25,6.7375
+3CL,MAT232,Differential Calculus,"CALAMBRO, L, Z",28070,L,A,61.0000,12,88.0000,2,0,-5.00,6.77272
+3CL,PHY232,Physics with Military Application I,"PADILLA, M, P",29242,B,A,50.0000,9,21.7500,1,0,-26.25,5.125
+3CL,PHY232,Physics with Military Application I,"ROSALES, J, B",29279,B,A,50.2750,9,22.3140,1,0,-25.411,5.18492
+3CL,PHY232,Physics with Military Application I,"ESPENIDA, E, G",29127,K,G,49.7250,9,23.0000,1,0,-25.275,5.19464
+3CL,PHY232,Physics with Military Application I,"GORGOD, R, D",27119,L,C,45.9750,8,22.0000,1,0,-23.025,5.22884
+3CL,PHY232,Physics with Military Application I,"ARCIAGA, H, E",28033,O,C,56.6500,9,19.0640,1,0,-22.286,5.40814
+3CL,PHY232,Physics with Military Application I,"IBRAHIM, M, S",29161,G,E,56.8750,9,19.0320,1,0,-22.093,5.42192
+3CL,PHY232,Physics with Military Application I,"BALANTA, J, C",28046,L,C,52.5000,8,17.0000,1,0,-21.50,5.34615
+3CL,PHY232,Physics with Military Application I,"REGANIT, V, R",29269,K,G,45.0250,8,25.0000,1,0,-20.975,5.38653
+3CL,PHY232,Physics with Military Application I,"BALMERA, J, D",29038,B,B,56.3750,9,21.7820,1,0,-19.843,5.58264
+3CL,PHY232,Physics with Military Application I,"RAMILLANO, E, D",29264,F,D,47.4250,8,24.2500,1,0,-19.325,5.51346
+3CL,PHY232,Physics with Military Application I,"SACLOLO, V, M",29285,K,G,48.8500,8,23.2820,1,0,-18.868,5.54861
+3CL,PHY232,Physics with Military Application I,"CERO, A, A",29090,I,F,48.2750,8,24.5640,1,0,-18.161,5.603
+3CL,PHY232,Physics with Military Application I,"MOJICA, J, E",27165,O,A,47.9000,8,25.2500,1,0,-17.85,5.62692
+3CL,PHY232,Physics with Military Application I,"CESNEROS, L, T",29091,F,D,56.8500,9,23.7820,1,0,-17.368,5.75942
+3CL,PHY232,Physics with Military Application I,"AURISTELA, S, L",29030,J,G,46.4750,8,27.3140,1,0,-17.211,5.67607
+3CL,PHY232,Physics with Military Application I,"PAGUIA, J, B",28259,O,C,63.8250,9,17.0640,1,0,-17.111,5.77778
+3CL,PHY232,Physics with Military Application I,"NOBELO, G, L",29230,K,G,50.5250,9,30.5000,1,0,-16.975,5.78750
+3CL,PHY232,Physics with Military Application I,"NAMBONG, C, A",29227,B,A,53.8750,9,27.7500,1,0,-16.375,5.83035
+3CL,PHY232,Physics with Military Application I,"BUHONG, L, D",28065,O,D,62.2750,9,20.3140,1,0,-15.411,5.89921
+3CL,PHY232,Physics with Military Application I,"PAG-A, K, P",29243,C,B,53.0000,8,22.7820,1,0,-15.218,5.82938
+3CL,PHY232,Physics with Military Application I,"PRACULLOS, A, J",28282,B,A,52.8250,8,23.0000,1,0,-15.175,5.83269
+3CL,PHY232,Physics with Military Application I,"CUSTODIO, M, A",29101,F,D,51.3750,8,25.0000,1,0,-14.625,5.875
+3CL,PHY232,Physics with Military Application I,"DILAG, K, A",29112,K,G,46.5000,7,23.2500,1,0,-14.25,5.8125
+3CL,PHY232,Physics with Military Application I,"LEYESA, D, D",29177,F,D,64.9500,9,19.0000,1,0,-14.05,5.99642
+3CL,PHY232,Physics with Military Application I,"DAET, X, G",29103,K,G,54.4250,9,29.9390,1,0,-13.636,6.02600
+3CL,PHY232,Physics with Military Application I,"CARPIO, J, C",29079,M,H,62.1250,9,22.2820,1,0,-13.593,6.02907
+3CL,PHY232,Physics with Military Application I,"MENDOZA, G, A",28233,O,F,53.7000,8,24.2500,1,0,-13.05,5.99615
+3CL,PHY232,Physics with Military Application I,"ALAUYA, U, N",28014,L,A,56.0250,8,22.1270,1,0,-12.848,6.01169
+3CL,PHY232,Physics with Military Application I,"POLLESCAS, L, L",29259,C,B,42.5500,6,22.3140,1,0,-12.136,5.89672
+3CL,PHY232,Physics with Military Application I,"MARQUESES, R, E",29213,N,H,54.5250,8,24.5640,1,0,-11.911,6.08376
+3CL,PHY232,Physics with Military Application I,"MONDING, J, G",29223,I,F,59.7000,9,26.5320,1,0,-11.768,6.15942
+3CL,PHY232,Physics with Military Application I,"LIWANAG, K, D",29184,F,D,59.1500,9,27.3460,1,0,-11.504,6.17828
+3CL,PHY232,Physics with Military Application I,"TRINIDAD, D, P",29326,J,F,56.8250,8,23.0640,1,0,-11.111,6.14530
+3CL,PHY232,Physics with Military Application I,"CARIAGA, E, S",28083,O,G,63.4000,9,23.5000,1,0,-11.10,6.20714
+3CL,PHY232,Physics with Military Application I,"SANICO, R, D",29297,F,D,59.9000,9,27.0320,1,0,-11.068,6.20942
+3CL,PHY232,Physics with Military Application I,"BUGAYONG, J, M",29059,I,F,60.3750,9,26.7500,1,0,-10.875,6.22321
+3CL,PHY232,Physics with Military Application I,"LORENZO, C, A",29187,C,B,63.9000,9,23.3780,1,0,-10.722,6.23414
+3CL,PHY232,Physics with Military Application I,"SULTIA, K, A",29307,M,G,61.1250,9,26.2500,1,0,-10.625,6.24107
+3CL,PHY232,Physics with Military Application I,"GARCIA, J, L",28154,L,A,62.6500,9,25.0320,1,0,-10.318,6.263
+3CL,PHY232,Physics with Military Application I,"BADE, K, A",29032,A,A,49.7250,7,24.5320,1,0,-9.743,6.18808
+3CL,PHY232,Physics with Military Application I,"PECDASEN, A, D",29250,J,F,52.5000,8,28.8140,1,0,-9.686,6.25492
+3CL,PHY232,Physics with Military Application I,"PARONE, P, F",28268,F,D,64.4500,9,24.0640,1,0,-9.486,6.32242
+3CL,PHY232,Physics with Military Application I,"PANAHON, A, F",28264,L,C,57.7750,8,23.7500,1,0,-9.475,6.27115
+3CL,PHY232,Physics with Military Application I,"SANTOS, C, L",29299,F,D,55.1250,9,33.5000,1,0,-9.375,6.33035
+3CL,PHY232,Physics with Military Application I,"CATOLICO, W, J",29086,F,D,58.8750,9,29.7820,1,0,-9.343,6.33264
+3CL,PHY232,Physics with Military Application I,"POSTIGO, A, M",29260,E,C,58.7250,8,23.2820,1,0,-8.993,6.30823
+3CL,PHY232,Physics with Military Application I,"MANALO, L, T",29205,F,D,50.7750,8,31.2820,1,0,-8.943,6.31207
+3CL,PHY232,Physics with Military Application I,"FLORES, J, E",29134,F,D,60.8750,8,21.2500,1,0,-8.875,6.31730
+3CL,PHY232,Physics with Military Application I,"SANCHEZ, R, N",29295,C,B,67.1500,9,22.0000,1,0,-8.85,6.36785
+3CL,PHY232,Physics with Military Application I,"OMOTONG, K, B",29238,B,A,59.3500,9,29.8460,1,0,-8.804,6.37114
+3CL,PHY232,Physics with Military Application I,"HUMIWAT, S, B",29160,G,E,46.9000,7,29.1000,1,0,-8.00,6.33333
+3CL,PHY232,Physics with Military Application I,"CARSON, A, E",29080,E,D,53.3750,8,30.1140,1,0,-7.511,6.42223
+3CL,PHY232,Physics with Military Application I,"GERONIMO, P, F",29148,N,H,61.6250,9,28.8780,1,0,-7.497,6.4645
+3CL,PHY232,Physics with Military Application I,"LOMIGO, R, G",29186,C,B,67.4500,9,23.1260,1,0,-7.424,6.46971
+3CL,PHY232,Physics with Military Application I,"RIVERA, J, G",29274,E,C,67.2000,9,23.5640,1,0,-7.236,6.48314
+3CL,PHY232,Physics with Military Application I,"ASOQUE, H, G",29027,M,H,54.0250,8,29.8140,1,0,-7.161,6.44915
+3CL,PHY232,Physics with Military Application I,"SARAPUDDIN, A, C",28312,F,D,59.1500,9,31.7500,1,0,-7.10,6.49285
+3CL,PHY232,Physics with Military Application I,"ERGINA, K, H",29122,F,D,59.6000,8,24.3140,1,0,-7.086,6.45492
+3CL,PHY232,Physics with Military Application I,"HINDAC, W, O",28175,I,F,54.1750,8,29.8140,1,0,-7.011,6.46069
+3CL,PHY232,Physics with Military Application I,"CARABIO, J, K",29077,G,E,57.0250,8,27.2500,1,0,-6.725,6.48269
+3CL,PHY232,Physics with Military Application I,"CERBO, J, P",29089,M,H,53.6250,7,23.7820,1,0,-6.593,6.45058
+3CL,PHY232,Physics with Military Application I,"AGUILAR, L, E",29006,D,C,47.7150,6,22.7320,1,0,-6.553,6.40427
+3CL,PHY232,Physics with Military Application I,"MARCIAL, A, O",29212,I,F,59.2500,8,25.2500,1,0,-6.50,6.5
+3CL,PHY232,Physics with Military Application I,"TUBERA, H, P",29327,H,E,58.3000,9,33.3460,1,0,-6.354,6.54614
+3CL,PHY232,Physics with Military Application I,"CHIMMON, C, O",29092,B,B,62.6500,9,29.0000,1,0,-6.35,6.54642
+3CL,PHY232,Physics with Military Application I,"DIONES, J, M",28122,L,C,59.5250,9,32.1280,1,0,-6.347,6.54664
+3CL,PHY232,Physics with Military Application I,"SUMAOY, K, S",29309,B,A,65.2250,9,26.5000,1,0,-6.275,6.55178
+3CL,PHY232,Physics with Military Application I,"JABAGAT, C, R",29164,I,F,59.5000,8,25.2500,1,0,-6.25,6.51923
+3CL,PHY232,Physics with Military Application I,"TIONGCO, A, A",28332,D,B,48.1500,7,29.7260,1,0,-6.124,6.48966
+3CL,PHY232,Physics with Military Application I,"ESCOBAR, A, V",28135,L,B,66.4250,9,25.5960,1,0,-5.979,6.57292
+3CL,PHY232,Physics with Military Application I,"SUNGA, L, A",29311,C,B,61.7750,9,30.2500,1,0,-5.975,6.57321
+3CL,PHY232,Physics with Military Application I,"MORALES, R, J",28238,K,G,59.7750,9,32.5640,1,0,-5.661,6.59564
+3CL,PHY232,Physics with Military Application I,"TOLENTINO, S, C",29324,J,F,64.1750,9,28.3140,1,0,-5.511,6.60635
+3CL,PHY232,Physics with Military Application I,"GUIABAO, R, M",29156,I,F,62.5500,9,30.3450,1,0,-5.105,6.63535
+3CL,PHY232,Physics with Military Application I,"SAPIGAO, M, H",28311,L,F,63.5750,9,29.3780,1,0,-5.047,6.6395
+3CL,PHY232,Physics with Military Application I,"BUYAYO, A, C",28067,G,E,59.2500,8,26.7820,1,0,-4.968,6.61784
+3CL,PHY232,Physics with Military Application I,"LORENZO, J, S",29188,I,F,63.5500,9,29.5640,1,0,-4.886,6.65100
+3CL,PHY232,Physics with Military Application I,"LUMIWES, Z, N",29193,C,B,65.3000,9,27.8140,1,0,-4.886,6.65100
+3CL,PHY232,Physics with Military Application I,"SAA, C, O",29282,N,H,52.9500,8,33.2500,1,0,-4.80,6.63076
+3CL,PHY232,Physics with Military Application I,"SANDOVAL, J, L",29296,C,B,61.4500,8,24.8460,1,0,-4.704,6.63815
+3CL,PHY232,Physics with Military Application I,"SALUNAT, E, A",29290,C,B,66.5750,9,26.7500,1,0,-4.675,6.66607
+3CL,PHY232,Physics with Military Application I,"COLETO, J, M",27057,O,F,61.0500,8,25.8460,1,0,-4.104,6.68430
+3CL,PHY232,Physics with Military Application I,"SABUNGAN, T, C",29284,H,E,52.1250,7,27.7820,1,0,-4.093,6.65891
+3CL,PHY232,Physics with Military Application I,"SUÑER, J, O",29310,J,F,54.2500,8,32.8460,1,0,-3.904,6.69969
+3CL,PHY232,Physics with Military Application I,"ASUNCION, M, H",29029,C,B,64.7500,8,22.5000,1,0,-3.75,6.71153
+3CL,PHY232,Physics with Military Application I,"MUALLIL, H, F",28382,N,H,54.7500,8,32.5640,1,0,-3.686,6.71646
+3CL,PHY232,Physics with Military Application I,"MANODON, J, B",28223,O,D,69.3750,9,25.0000,1,0,-3.625,6.74107
+3CL,PHY232,Physics with Military Application I,"TUMAPANG, M, D",29329,I,E,61.4250,9,33.0960,1,0,-3.479,6.7515
+3CL,PHY232,Physics with Military Application I,"PALAHANG, V, T",29244,B,A,60.2500,9,34.3760,1,0,-3.374,6.759
+3CL,PHY232,Physics with Military Application I,"LAURETA, J, C",29175,D,C,40.8750,5,25.7850,1,0,-3.34,6.66599
+3CL,PHY232,Physics with Military Application I,"ILUMIN, E, S",29162,G,E,64.7000,9,30.0000,1,0,-3.30,6.76428
+3CL,PHY232,Physics with Military Application I,"LEBRILLA, R, P",28196,L,B,62.5500,8,25.3140,1,0,-3.136,6.75876
+3CL,PHY232,Physics with Military Application I,"VALENZUELA, A, D",29335,I,E,58.5000,8,29.5000,1,0,-3.00,6.76923
+3CL,PHY232,Physics with Military Application I,"PAMBID, J, S",28262,O,D,60.9500,8,27.0640,1,0,-2.986,6.77030
+3CL,PHY232,Physics with Military Application I,"SAN DIEGO, G, L",29292,N,H,69.3250,9,25.7500,1,0,-2.925,6.79107
+3CL,PHY232,Physics with Military Application I,"TUBBAN, H, B",28336,O,D,58.0750,7,23.0000,1,0,-2.925,6.75625
+3CL,PHY232,Physics with Military Application I,"DOONG, E, C",28126,O,D,63.6500,9,31.5000,1,0,-2.85,6.79642
+3CL,PHY232,Physics with Military Application I,"GARCIA, J, M",29143,C,B,72.5500,9,22.7500,1,0,-2.70,6.80714
+3CL,PHY232,Physics with Military Application I,"ABONITA, R, C",29001,E,D,65.5000,9,29.8140,1,0,-2.686,6.80814
+3CL,PHY232,Physics with Military Application I,"PALCONGAN, L, S",29246,H,E,64.0500,9,31.3460,1,0,-2.604,6.814
+3CL,PHY232,Physics with Military Application I,"OBELLO, J, B",29234,I,F,63.8250,9,31.6280,1,0,-2.547,6.81807
+3CL,PHY232,Physics with Military Application I,"ORINE, V, G",29240,K,G,59.1500,9,36.3140,1,0,-2.536,6.81885
+3CL,PHY232,Physics with Military Application I,"LUMINES, H, G",29192,H,E,59.6250,8,28.8460,1,0,-2.529,6.80546
+3CL,PHY232,Physics with Military Application I,"UMALI, S, B",29331,J,F,64.6500,9,31.0640,1,0,-2.286,6.83671
+3CL,PHY232,Physics with Military Application I,"CAHAYON, M, C",28068,O,D,71.6750,9,24.0660,1,0,-2.259,6.83864
+3CL,PHY232,Physics with Military Application I,"CENTENO, J, C",29088,F,D,64.7750,9,31.0000,1,0,-2.225,6.84107
+3CL,PHY232,Physics with Military Application I,"OBCEMANE, J, G",29233,N,H,61.5250,8,27.2500,1,0,-2.225,6.82884
+3CL,PHY232,Physics with Military Application I,"LLANETA, S, F",28200,O,C,69.5250,9,26.3140,1,0,-2.161,6.84564
+3CL,PHY232,Physics with Military Application I,"VITAO, G, C",29343,G,D,54.0250,7,27.8140,1,0,-2.161,6.81991
+3CL,PHY232,Physics with Military Application I,"LUSAC, L, M",29195,H,E,67.8500,9,28.0000,1,0,-2.15,6.84642
+3CL,PHY232,Physics with Military Application I,"RODRIGUEZ, R, S",29276,B,A,59.2250,8,29.7500,1,0,-2.025,6.84423
+3CL,PHY232,Physics with Military Application I,"SADICON, J, O",29286,K,G,63.7000,9,32.2820,1,0,-2.018,6.85585
+3CL,PHY232,Physics with Military Application I,"BONGOLAN, N, A",28361,L,A,61.1750,8,27.8460,1,0,-1.979,6.84776
+3CL,PHY232,Physics with Military Application I,"MARTINEZ, A, C",28229,O,G,61.8750,8,27.1560,1,0,-1.969,6.84853
+3CL,PHY232,Physics with Military Application I,"CUÑADO, L, L",29100,M,H,56.8250,7,25.2500,1,0,-1.925,6.83958
+3CL,PHY232,Physics with Military Application I,"BERBANO, B, M",28054,E,nc,5.2000,1,0,0,0,-1.80,5.2
+3CL,PHY232,Physics with Military Application I,"SABAS, J, S",29283,B,A,65.3000,9,31.0000,1,0,-1.70,6.87857
+3CL,PHY232,Physics with Military Application I,"CAVADA, G, C",29087,J,G,64.5750,9,31.7820,1,0,-1.643,6.88264
+3CL,PHY232,Physics with Military Application I,"DELICA, V, P",29110,A,A,53.2000,7,29.2500,1,0,-1.55,6.87083
+3CL,PHY232,Physics with Military Application I,"PIZON, V, A",29258,B,A,64.0000,9,32.5000,1,0,-1.50,6.89285
+3CL,PHY232,Physics with Military Application I,"CORDERO, S, B",29094,M,H,66.7000,9,30.0000,1,0,-1.30,6.90714
+3CL,PHY232,Physics with Military Application I,"MANGALILI, V, S",29209,C,B,64.4250,8,25.2820,1,0,-1.293,6.90053
+3CL,PHY232,Physics with Military Application I,"RAMASTA, C, S",29263,C,B,70.1000,9,26.7500,1,0,-1.15,6.91785
+3CL,PHY232,Physics with Military Application I,"RAMIRO, R, G",28286,L,C,72.0250,9,25.0320,1,0,-0.943,6.93264
+3CL,PHY232,Physics with Military Application I,"BOWAKEN, L, P",28062,J,G,65.6250,9,31.5320,1,0,-0.843,6.93978
+3CL,PHY232,Physics with Military Application I,"ALIADO, J, M",29011,J,G,55.7500,8,34.4710,1,0,-0.779,6.94007
+3CL,PHY232,Physics with Military Application I,"CASIPE, P, L",29081,F,D,61.6000,9,35.6270,1,0,-0.773,6.94478
+3CL,PHY232,Physics with Military Application I,"UNDANG, J, G",29332,M,G,61.4250,9,35.8500,1,0,-0.725,6.94821
+3CL,PHY232,Physics with Military Application I,"BAG-AO, P, A",29035,I,F,65.6500,9,31.6580,1,0,-0.692,6.95057
+3CL,PHY232,Physics with Military Application I,"SUPLIDO, C, G",29312,H,E,65.6000,9,31.8630,1,0,-0.537,6.96164
+3CL,PHY232,Physics with Military Application I,"OLIVEROS, J, P",29237,C,B,73.1750,9,24.3780,1,0,-0.447,6.96807
+3CL,PHY232,Physics with Military Application I,"VALENCERINA, B, L",29334,M,G,57.3500,8,33.2500,1,0,-0.40,6.96923
+3CL,PHY232,Physics with Military Application I,"TORREFRANCA, M, Q",28334,D,B,68.6000,9,29.0320,1,0,-0.368,6.97371
+3CL,PHY232,Physics with Military Application I,"RUBIO, J, R",29280,K,G,65.5250,9,32.1590,1,0,-0.316,6.97742
+3CL,PHY232,Physics with Military Application I,"CAMAROTE, J, F",28076,O,F,59.3500,8,31.3780,1,0,-0.272,6.97907
+3CL,PHY232,Physics with Military Application I,"SANCHEZ, K, -",29294,N,H,63.2500,9,34.5320,1,0,-0.218,6.98442
+3CL,PHY232,Physics with Military Application I,"OLIVAR, A, M",29236,J,F,65.3750,9,32.5640,1,0,-0.061,6.99564
+3CL,PSY232,Psychology,"SUMAOY, K, S",29309,B,A,79.0000,13,69.2500,2,0,-12.75,6.44565
+3CL,PSY232,Psychology,"PADILLA, M, P",29242,B,A,72.5000,10,59.2500,2,0,-8.25,6.5875
+3CL,PSY232,Psychology,"CESNEROS, L, T",29091,F,D,63.2500,10,70.7500,2,0,-6.00,6.7
+3CL,PSY232,Psychology,"ABULENCIA, M, P",29003,M,H,74.5500,11,68.5000,2,0,-3.95,6.81190
+3CL,PSY232,Psychology,"CARSON, A, E",29080,E,D,95.7500,13,62.0000,2,0,-3.25,6.85869
+3CL,PSY232,Psychology,"PALAHANG, V, T",29244,B,A,79.8000,12,72.2500,2,0,-1.95,6.91136
+3CL,PSY232,Psychology,"LORENZO, J, S",29188,I,F,89.0000,13,71.2500,2,0,-0.75,6.96739
+3CL,RM232,Resource Management,"VALENCERINA, B, L",29334,M,G,77.7800,9,20.1500,1,0,-0.07,6.995
+3CL,RM232,Resource Management,"ABULENCIA, M, P",29003,M,H,57.5800,7,25.3500,1,0,-1.07,6.91083
+3CL,RM232,Resource Management,"MOJICA, J, E",27165,O,A,104.3100,14,62.6000,2,0,-1.09,6.95458
+3CL,RM232,Resource Management,"EDURISE, K, N",29119,M,H,61.7200,8,27.9500,1,0,-1.33,6.89769
+3CL,RM232,Resource Management,"UNDANG, J, G",29332,M,G,61.7300,8,27.3000,1,0,-1.97,6.84846
+3CL,RM232,Resource Management,"CERBO, J, P",29089,M,H,64.1600,8,23.4000,1,0,-3.44,6.73538
+3CL,RM232,Resource Management,"CUARESMA, A, T",29098,M,H,72.8100,9,21.4500,1,0,-3.74,6.73285
+3CL,RM232,Resource Management,"CORDERO, S, B",29094,M,H,66.5900,9,23.4000,1,0,-8.01,6.42785
+3CL,RM232,Resource Management,"CARPIO, J, C",29079,M,H,60.8800,8,21.4500,1,0,-8.67,6.33307
+3CL,RM232,Resource Management,"AGUILAR, L, E",29006,D,C,71.0000,11,67.0000,2,0,-9.00,6.57142
