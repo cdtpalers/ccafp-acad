@@ -15,7 +15,7 @@ export const TERM1_WEEK_CSV_FILES = {
   14: '/week14_deficiencies.csv',
 };
 
-export const TERM2_WEEKS = [11, 10, 9, 7, 6, 5, 4, 3, 2, 1];
+export const TERM2_WEEKS = [12, 11, 10, 9, 7, 6, 5, 4, 3, 2, 1];
 export const TERM2_WEEK_CSV_FILES = {
   1: '/term2_week1_deficiencies.csv',
   2: '/term2_week2_deficiencies.csv',
@@ -27,6 +27,7 @@ export const TERM2_WEEK_CSV_FILES = {
   9: '/term2_week9_deficiencies.csv',
   10: '/term2_week10_deficiencies.csv',
   11: '/term2_week11_deficiencies.csv',
+  12: '/term2_week12_deficiencies.csv',
 };
 
 export const TERM1_4CL_WEEKS = [13, 12, 11, 10, 9, 8, 7, 6];
